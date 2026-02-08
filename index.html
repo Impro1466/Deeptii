@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Deepti 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --pink:#ffb6c1;
+  --rose:#ff4f8b;
+  --bg:#0b0b12;
+  --glass:rgba(255,255,255,.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:radial-gradient(circle at top,#1b1b30,var(--bg));
+  color:white;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 25px;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:3.6rem;
+  color:var(--rose);
+  text-shadow:0 0 30px rgba(255,79,139,.6);
+}
+.hero p{
+  margin-top:25px;
+  font-size:1.2rem;
+  max-width:800px;
+  line-height:1.8;
+}
+
+/* SECTION */
+section{
+  position:relative;
+  padding:120px 25px;
+}
+
+/* WAVY DIVIDER */
+.wave{
+  position:absolute;
+  top:-1px;
+  left:0;
+  width:100%;
+  height:80px;
+  overflow:hidden;
+}
+.wave svg{
+  width:100%;
+  height:100%;
+}
+
+/* TITLES */
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:2.6rem;
+  text-align:center;
+  color:var(--pink);
+  margin-bottom:70px;
+}
+
+/* ORGANIC SHAPES */
+.shape-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:60px;
+  max-width:1100px;
+  margin:auto;
+  position:relative;
+}
+
+/* dotted connector */
+.shape-grid::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:0;
+  bottom:0;
+  border-left:2px dotted rgba(255,182,193,.4);
+  transform:translateX(-50%);
+}
+
+.shape{
+  background:var(--glass);
+  padding:40px 35px;
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 40px rgba(255,182,193,.25);
+  line-height:1.7;
+  font-size:1.05rem;
+  opacity:0;
+  transform:translateY(60px) scale(.9);
+  transition:.8s ease;
+}
+
+/* cutout shapes */
+.shape.one{border-radius:60% 40% 55% 45% / 60% 50% 50% 40%}
+.shape.two{border-radius:40% 60% 45% 55% / 50% 60% 40% 50%}
+.shape.three{border-radius:55% 45% 60% 40% / 45% 55% 45% 55%}
+
+.shape.show{
+  opacity:1;
+  transform:none;
+}
+
+/* LETTER */
+.letter{
+  max-width:800px;
+  margin:auto;
+  background:var(--glass);
+  padding:50px;
+  border-radius:60px;
+  font-family:'Playfair Display',serif;
+  font-size:1.35rem;
+  line-height:1.9;
+  opacity:.4;
+  transform:scale(.9);
+  transition:.9s ease;
+}
+.letter.open{
+  opacity:1;
+  transform:scale(1);
+  box-shadow:0 0 60px rgba(255,79,139,.5);
+}
+
+/* TIMELINE */
+.timeline{
+  max-width:700px;
+  margin:auto;
+  position:relative;
+}
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:0;
+  bottom:0;
+  border-left:2px dashed rgba(255,182,193,.4);
+}
+.step{
+  margin:60px 0;
+  padding:30px;
+  background:var(--glass);
+  border-radius:30px;
+  width:80%;
+}
+.step:nth-child(odd){margin-left:auto}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:25px;
+  max-width:900px;
+  margin:auto;
+}
+.gallery img{
+  width:100%;
+  border-radius:40px;
+  box-shadow:0 0 35px rgba(255,79,139,.4);
+}
+
+/* FOOTER */
+footer{
+  padding:80px 20px;
+  text-align:center;
+  opacity:.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div>
+    <h1>Deepti 💖</h1>
+    <p>
+      This page isn’t divided into sections.  
+      It’s divided into feelings, moments, and everything you are.
+    </p>
+  </div>
+</div>
+
+<section>
+  <div class="wave">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+      <path d="M0,40 C200,90 400,10 600,40 800,70 1000,20 1200,40 1400,60 1440,40 1440,40 L1440,0 L0,0 Z"
+      fill="#0b0b12"/>
+    </svg>
+  </div>
+
+  <div class="section-title">Perfect In Every Way 🌸</div>
+
+  <div class="shape-grid">
+    <div class="shape one">Your kindness feels natural, never forced</div>
+    <div class="shape two">Your presence makes everything calmer</div>
+    <div class="shape three">Your beauty feels effortless</div>
+    <div class="shape one">You love with your whole heart</div>
+    <div class="shape two">You make people feel safe</div>
+    <div class="shape three">You are rare in the best way</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Our Little Journey 🕊️</div>
+
+  <div class="timeline">
+    <div class="step">The day I noticed you were different</div>
+    <div class="step">The first time you made me smile</div>
+    <div class="step">The moment feelings grew quietly</div>
+    <div class="step">Every day choosing you again</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Tap To Open 💌</div>
+  <div class="letter" id="letter">
+    Deepti,<br><br>
+    You don’t try to be perfect.  
+    You just exist — and that’s enough to make everything better.
+    <br><br>
+    This page is just a reflection of how deeply you matter.
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Moments Of You 🌙</div>
+  <div class="gallery">
+    <img src="deepti1.jpg">
+    <img src="deepti2.jpg">
+  </div>
+</section>
+
+<footer>
+  Made with love 🤍 — and a lot of feelings
+</footer>
+
+<script>
+// reveal on scroll
+const shapes=document.querySelectorAll('.shape,.step');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting)e.target.classList.add('show');
+  });
+},{threshold:.2});
+shapes.forEach(s=>observer.observe(s));
+
+// open letter
+document.getElementById("letter").onclick=()=>{
+  letter.classList.toggle("open");
+};
+</script>
+
+</body>
+</html>
